@@ -1,6 +1,6 @@
 # Talleres de Algoritmos 3
 
-Trabajos prácticos desarrollados para la materia **Algoritmos y Estructuras de Datos III** de la Licenciatura en Ciencia de Datos (UBA).
+Talleres desarrollados para la materia **Algoritmos y Estructuras de Datos III** de la Licenciatura en Ciencia de Datos (UBA).
 
 ## Descripción
 
